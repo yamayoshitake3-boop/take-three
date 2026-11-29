@@ -1,0 +1,758 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>合同会社TAKE THREE｜鈑金見積の適正化・透明化で自動車業界の未来を明るく</title>
+<meta name="description" content="WINCAR正規代理店。見積分析システムとシステム導入支援で、自動車業界の未来に貢献します。全国対応（オンライン相談可）。">
+<link rel="stylesheet" href="style.css">
+<style>
+/* ===== Hero ===== */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  padding: 120px 32px 80px;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(26, 26, 26, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(26, 26, 26, 0.04) 1px, transparent 1px);
+  background-size: 60px 60px;
+  pointer-events: none;
+}
+
+.hero-bg-text {
+  position: absolute;
+  right: -50px;
+  bottom: -40px;
+  font-family: var(--font-en);
+  font-size: clamp(140px, 22vw, 320px);
+  font-weight: 900;
+  color: var(--color-bg-alt);
+  line-height: 0.85;
+  letter-spacing: -0.04em;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.hero-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  width: 100%;
+  position: relative;
+  z-index: 1;
+}
+
+.hero-eyebrow {
+  font-family: var(--font-en);
+  font-size: 13px;
+  letter-spacing: 0.3em;
+  color: var(--color-accent);
+  text-transform: uppercase;
+  margin-bottom: 24px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  opacity: 0;
+  animation: fadeUp 0.8s 0.2s forwards;
+}
+
+.hero-eyebrow::before {
+  content: "";
+  width: 48px;
+  height: 1px;
+  background: var(--color-accent);
+}
+
+.hero h1 {
+  font-family: var(--font-display);
+  font-size: clamp(38px, 6.5vw, 76px);
+  font-weight: 800;
+  line-height: 1.25;
+  letter-spacing: 0.01em;
+  margin-bottom: 36px;
+  opacity: 0;
+  animation: fadeUp 0.8s 0.4s forwards;
+}
+
+.hero h1 .highlight {
+  position: relative;
+  display: inline-block;
+  color: var(--color-accent);
+}
+
+.hero h1 .highlight::after {
+  content: "";
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: var(--color-accent);
+  opacity: 0.2;
+}
+
+.hero-lead {
+  font-size: 17px;
+  line-height: 2;
+  max-width: 560px;
+  margin-bottom: 48px;
+  color: var(--color-ink-soft);
+  opacity: 0;
+  animation: fadeUp 0.8s 0.6s forwards;
+}
+
+.hero-cta {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  opacity: 0;
+  animation: fadeUp 0.8s 0.8s forwards;
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ===== 2つのソリューション ===== */
+.solutions {
+  background: var(--color-bg-alt);
+  padding: var(--space-section) 32px;
+  position: relative;
+}
+
+.solutions-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+.solutions-intro {
+  text-align: center;
+  margin-bottom: 80px;
+}
+
+.solutions-intro .section-label {
+  justify-content: center;
+}
+
+.solutions-intro .section-label::before,
+.solutions-intro .section-label::after {
+  content: "";
+  width: 32px;
+  height: 1px;
+  background: var(--color-accent);
+}
+
+.solutions-intro p {
+  max-width: 640px;
+  margin: 24px auto 0;
+  color: var(--color-ink-soft);
+  font-size: 16px;
+}
+
+.solutions-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+
+.solution-card {
+  background: var(--color-bg);
+  padding: 56px 48px;
+  position: relative;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  border: 1px solid var(--color-line);
+}
+
+.solution-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 24px 48px rgba(26, 26, 26, 0.08);
+}
+
+.solution-number {
+  position: absolute;
+  top: 32px;
+  right: 32px;
+  font-family: var(--font-en);
+  font-size: 80px;
+  font-weight: 900;
+  color: var(--color-bg-alt);
+  line-height: 1;
+}
+
+.solution-tag {
+  display: inline-block;
+  font-family: var(--font-en);
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  padding: 6px 14px;
+  background: var(--color-ink);
+  color: var(--color-bg);
+  margin-bottom: 24px;
+  text-transform: uppercase;
+}
+
+.solution-card h3 {
+  font-family: var(--font-display);
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 16px;
+  line-height: 1.4;
+}
+
+.solution-card .sub {
+  color: var(--color-accent);
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 24px;
+  letter-spacing: 0.05em;
+}
+
+.solution-card p {
+  color: var(--color-ink-soft);
+  font-size: 16px;
+  margin-bottom: 32px;
+  line-height: 2;
+}
+
+.solution-features {
+  list-style: none;
+  margin-bottom: 32px;
+}
+
+.solution-features li {
+  padding: 12px 0;
+  border-bottom: 1px dashed var(--color-line);
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.solution-features li::before {
+  content: "◆";
+  color: var(--color-accent);
+  font-size: 10px;
+}
+
+.solution-link {
+  font-family: var(--font-en);
+  font-size: 13px;
+  letter-spacing: 0.15em;
+  font-weight: 600;
+  text-transform: uppercase;
+  border-bottom: 1px solid var(--color-ink);
+  padding-bottom: 4px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: gap 0.3s ease;
+}
+
+.solution-link:hover {
+  gap: 14px;
+  color: var(--color-accent);
+  border-color: var(--color-accent);
+}
+
+/* ===== Why TAKE THREE ===== */
+.why {
+  padding: var(--space-section) 32px;
+}
+
+.why-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1.3fr;
+  gap: 80px;
+  align-items: start;
+}
+
+.why-text .section-title {
+  margin-bottom: 24px;
+}
+
+.why-text > p {
+  color: var(--color-ink-soft);
+  font-size: 16px;
+  line-height: 2;
+}
+
+.why-points {
+  display: grid;
+  gap: 32px;
+}
+
+.why-point {
+  display: grid;
+  grid-template-columns: 60px 1fr;
+  gap: 24px;
+  padding-bottom: 32px;
+  border-bottom: 1px solid var(--color-line);
+}
+
+.why-point:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.why-point-num {
+  font-family: var(--font-en);
+  font-size: 36px;
+  font-weight: 700;
+  color: var(--color-accent);
+  line-height: 1;
+}
+
+.why-point h4 {
+  font-family: var(--font-display);
+  font-size: 20px;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+.why-point p {
+  color: var(--color-ink-soft);
+  font-size: 16px;
+  line-height: 2;
+}
+
+/* ===== CTA ===== */
+.cta-section {
+  background: var(--color-ink);
+  color: var(--color-bg);
+  padding: 100px 32px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.cta-section::before {
+  content: "CONTACT";
+  position: absolute;
+  font-family: var(--font-en);
+  font-size: clamp(120px, 18vw, 240px);
+  font-weight: 900;
+  color: rgba(255, 255, 255, 0.04);
+  letter-spacing: -0.04em;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  white-space: nowrap;
+}
+
+.cta-inner {
+  max-width: 720px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.cta-section h2 {
+  font-family: var(--font-display);
+  font-size: clamp(28px, 4vw, 40px);
+  margin-bottom: 24px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.cta-section p {
+  color: #ddd7cb;
+  margin-bottom: 40px;
+  font-size: 17px;
+  line-height: 2;
+}
+
+.cta-section .btn-primary {
+  background: var(--color-bg);
+  color: var(--color-ink);
+}
+
+.cta-section .btn-primary:hover {
+  background: var(--color-accent);
+  color: var(--color-bg);
+}
+
+@media (max-width: 768px) {
+  .solutions-grid {
+    grid-template-columns: 1fr;
+  }
+  .why-inner {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+  .solution-card {
+    padding: 40px 28px;
+  }
+}
+
+/* ===== ビジュアルバンド ===== */
+.visual-band {
+  padding: clamp(50px, 8vw, 96px) 32px;
+  background: var(--color-bg-alt);
+  border-top: 1px solid var(--color-line);
+  border-bottom: 1px solid var(--color-line);
+}
+.visual-band-inner {
+  max-width: 820px;
+  margin: 0 auto;
+}
+.visual-figure { margin: 0; }
+.visual-figure .illust {
+  width: 100%;
+  max-width: 680px;
+  margin: 0 auto;
+}
+.visual-caption {
+  margin-top: 28px;
+  text-align: center;
+  font-size: 17px;
+  line-height: 2;
+  color: var(--color-ink-soft);
+  max-width: 560px;
+  margin-left: auto;
+  margin-right: auto;
+}
+@media (max-width: 768px) {
+  .visual-caption { font-size: 15px; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="nav-inner">
+    <a href="index.html" class="logo">
+      <span class="logo-mark"></span>
+      <span>TAKE THREE</span>
+    </a>
+    <button class="menu-toggle" aria-label="メニュー">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="faq.html">FAQ</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="hero-bg-text">03</div>
+  <div class="hero-inner">
+    <p class="hero-eyebrow">For The Future of Auto Body Industry</p>
+    <h1>
+      『鈑金見積の<span class="highlight">適正化・透明化</span>』で<br>
+      自動車業界の未来を明るく！
+    </h1>
+    <p class="hero-lead">
+      見えない計上漏れを見つける見積分析システムと、現場が変わるシステム導入・支援。<br>
+      他にはない本格的輸入車鈑金見積ソフト「WINCAR」正規代理店として、<br>
+      お客様の利益向上に貢献します。
+    </p>
+    <div class="hero-cta">
+      <a href="services.html" class="btn btn-primary">サービスを見る</a>
+      <a href="contact.html" class="btn btn-outline">お問い合わせ</a>
+    </div>
+  </div>
+</section>
+
+<!-- Two Solutions -->
+<section class="solutions">
+  <div class="solutions-inner">
+    <div class="solutions-intro">
+      <div class="section-label">Two Solutions, One Entrance</div>
+      <h2 class="section-title">同じ入口から、<em>2つの解決策</em>。</h2>
+      <p>「利益が出ない」という同じ課題に、システムと分析、両側からアプローチします。<br>
+      お客様の状況に合わせて、最適なソリューションをご提案します。</p>
+    </div>
+
+    <div class="solutions-grid">
+
+      <article class="solution-card">
+        <div class="solution-number">01</div>
+        <span class="solution-tag">System</span>
+        <h3>システム導入支援</h3>
+        <p class="sub">— WINCARを軸に、現場が変わる仕組みを</p>
+        <p>イタリアで80%以上のシェアを誇るWINCAR正規代理店として、輸入車対応の深さと充実した調色ロジックを活かした見積環境を提供。お客様のニーズに応じて、国産車向けの他社ソフトも含めた最適なシステムをご提案します。</p>
+        <ul class="solution-features">
+          <li>WINCAR（輸入車向け）の正規代理店</li>
+          <li>国産車向け他社ソフトのご提案も可能</li>
+          <li>業務フロー整備と運用サポート</li>
+          <li>システム導入後の継続フォロー</li>
+        </ul>
+        <a href="services.html#system" class="solution-link">詳しく見る</a>
+      </article>
+
+      <article class="solution-card">
+        <div class="solution-number">02</div>
+        <span class="solution-tag">Estimate</span>
+        <h3>見積分析コンサルティング</h3>
+        <p class="sub">— 見えない計上漏れを、データで発見</p>
+        <p>自研センター指数準拠の独自分析システムで、見積書から見えなくなっている計上漏れを発見。データに基づく具体的な改善提案で、見えない計上漏れを見つけ、利益につなげます。</p>
+        <ul class="solution-features">
+          <li>独自AIシステムによる見積分析</li>
+          <li>付帯・付加作業の計上漏れ検出</li>
+          <li>業界基準との比較レポート</li>
+          <li>具体的な改善提案つき</li>
+        </ul>
+        <a href="services.html#estimate" class="solution-link">詳しく見る</a>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ビジュアルバンド：見積分析のイメージ -->
+<section class="visual-band">
+  <div class="visual-band-inner">
+    <figure class="visual-figure">
+      <svg class="illust" viewBox="0 0 760 380" role="img" aria-labelledby="vb-title">
+        <title id="vb-title">見積書の中から、見えない計上漏れを見つけ出すイメージ図</title>
+        <!-- 四隅の製図トンボ（適正化・透明化のモチーフ） -->
+        <g class="stroke-accent" stroke-width="1.5">
+          <path d="M28 40 h22 M28 40 v22"/>
+          <path d="M732 40 h-22 M732 40 v22"/>
+          <path d="M28 340 h22 M28 340 v-22"/>
+          <path d="M732 340 h-22 M732 340 v-22"/>
+        </g>
+        <!-- 見積書 -->
+        <g>
+          <path class="fill-bg stroke-ink" stroke-width="2" d="M120 70 h250 l44 44 v196 h-294 Z"/>
+          <path class="stroke-ink" stroke-width="2" d="M370 70 v44 h44"/>
+          <!-- ヘッダー帯 -->
+          <rect class="fill-accent" x="150" y="104" width="150" height="12" rx="2"/>
+          <!-- 明細行 -->
+          <g class="stroke-ink" stroke-width="2" stroke-linecap="round" opacity="0.8">
+            <path d="M150 150 h150"/><path d="M330 150 h54"/>
+            <path d="M150 178 h130"/><path d="M330 178 h54"/>
+            <path d="M150 234 h150"/><path d="M330 234 h54"/>
+            <path d="M150 262 h120"/><path d="M330 262 h54"/>
+          </g>
+          <!-- 見落とされていた行（ハイライト） -->
+          <rect class="fill-accent" x="142" y="194" width="266" height="26" rx="4" opacity="0.14"/>
+          <g class="stroke-accent" stroke-width="2.5" stroke-linecap="round">
+            <path d="M150 206 h150"/><path d="M330 206 h54"/>
+          </g>
+        </g>
+        <!-- ルーペ -->
+        <g>
+          <circle class="fill-bg stroke-accent" stroke-width="4" cx="420" cy="206" r="78"/>
+          <circle class="stroke-ink" stroke-width="2" cx="420" cy="206" r="78" opacity="0.15"/>
+          <path class="stroke-accent" stroke-width="10" stroke-linecap="round" d="M476 262 L548 334"/>
+          <!-- ルーペ内：見つかった項目＋チェック -->
+          <g class="stroke-ink" stroke-width="3" stroke-linecap="round">
+            <path d="M378 192 h52" opacity="0.7"/>
+            <path d="M378 220 h40" opacity="0.7"/>
+          </g>
+          <path class="stroke-accent" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none" d="M392 206 l10 11 20 -24"/>
+        </g>
+        <!-- 右側：発見の指標 -->
+        <g>
+          <circle class="fill-accent" cx="628" cy="150" r="30"/>
+          <path class="stroke-bg" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none" d="M616 150 l8 9 16 -19"/>
+          <path class="stroke-accent" stroke-width="2" stroke-dasharray="4 5" d="M628 184 v70"/>
+          <circle class="fill-ink" cx="628" cy="262" r="5"/>
+        </g>
+      </svg>
+      <figcaption class="visual-caption">見積書の一行一行を客観的な基準で分析し、見えなくなっていた計上漏れを見つけ出します。</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- Why -->
+<section class="why">
+  <div class="why-inner">
+    <div class="why-text">
+      <div class="section-label">Why TAKE THREE</div>
+      <h2 class="section-title">選ばれる<em>3つの理由</em>。</h2>
+      <p>システムを売って終わりではなく、業界知識とノウハウで活かしきる。TAKE THREEは、お客様に寄り添う伴走型パートナーとして、業界の未来と発展に貢献します。</p>
+    </div>
+
+    <div class="why-points">
+      <div class="why-point">
+        <div class="why-point-num">01</div>
+        <div>
+          <h4>自動車業界24年の知見</h4>
+          <p>自動車業界に24年携わってきた中で、特に「鈑金見積」の領域を深く掘り下げてきました。システムを導入するだけでは解決しないお客様の本当の悩みに、業界知識とノウハウで応えます。</p>
+        </div>
+      </div>
+      <div class="why-point">
+        <div class="why-point-num">02</div>
+        <div>
+          <h4>独自の分析システム</h4>
+          <p>454キーワードを実装した独自の見積分析システムで、人の目では見落としがちな計上漏れを自動検出。データに基づいて、見えない計上漏れを見つけ、利益につなげます。</p>
+        </div>
+      </div>
+      <div class="why-point">
+        <div class="why-point-num">03</div>
+        <div>
+          <h4>伴走型のパートナーシップ</h4>
+          <p>WINCAR正規代理店として輸入車対応の深さを提供しつつ、国産車向けソフトも含めて柔軟にご提案。全国に対応し、オンラインでの相談・分析にも対応します。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+  <div class="cta-inner">
+    <h2>お客様の現状を、<br>お聞かせください。</h2>
+    <p>「自社にはどちらが合うか」「導入の流れを知りたい」など、お気軽にお問い合わせください。<br>
+    まずはメール・お電話にてご相談を承ります。</p>
+    <a href="contact.html" class="btn btn-primary">お問い合わせはこちら</a>
+  </div>
+</section>
+
+</main>
+
+<!-- モーダル：個人情報保護方針 -->
+<div id="privacy-modal">
+  <div class="privacy-modal-content">
+    <button class="privacy-close-btn" onclick="closePrivacyModal()">×</button>
+    <h2>個人情報保護方針</h2>
+    <p>合同会社TAKE THREE（以下「当社」といいます）は、お客様および取引先関係者の個人情報の重要性を認識し、適切に保護するため、以下のとおり個人情報保護方針を定めます。</p>
+
+    <h3>【1．取得する個人情報】</h3>
+    <p>当社は、以下の個人情報を取得することがあります。</p>
+    <ul>
+      <li>氏名</li>
+      <li>生年月日</li>
+      <li>住所</li>
+      <li>電話番号、メールアドレス</li>
+      <li>勤務先情報</li>
+      <li>車両情報</li>
+      <li>リース契約に必要な情報</li>
+      <li>本人確認書類情報</li>
+      <li>他社システムから移行された顧客・取引先情報</li>
+    </ul>
+
+    <h3>【2．利用目的】</h3>
+    <ul>
+      <li>サービス提供（販売・修理・見積・部品手配）</li>
+      <li>リース契約の審査・締結・管理</li>
+      <li>提携会社への審査依頼</li>
+      <li>部品メーカー等への発注</li>
+      <li>本人確認および不正防止</li>
+      <li>システム移行・データ統合・業務効率化</li>
+      <li>お問い合わせ対応</li>
+    </ul>
+
+    <h3>【3．第三者提供】</h3>
+    <p>当社は以下の場合に個人情報を提供することがあります。</p>
+    <ul>
+      <li>（1）リース会社・金融機関への提供</li>
+      <li>（2）メーカー・仕入先・修理業者への提供</li>
+      <li>（3）システム提供会社・ITベンダーへの提供</li>
+      <li>（4）法令に基づく場合</li>
+    </ul>
+    <p>※必要最小限に限定します。</p>
+
+    <h3>【4．データ移行に関する取扱い】</h3>
+    <p>他社システムから移行された個人情報については、</p>
+    <ul>
+      <li>適法に取得された情報であることを前提とし</li>
+      <li>利用目的の範囲内でのみ使用し</li>
+      <li>安全管理を徹底します</li>
+    </ul>
+
+    <h3>【5．安全管理措置】</h3>
+    <ul>
+      <li>アクセス制限</li>
+      <li>パスワード管理</li>
+      <li>書類の施錠保管</li>
+      <li>不要データの削除</li>
+      <li>従業員教育</li>
+    </ul>
+
+    <h3>【6．保有期間】</h3>
+    <p>必要期間のみ保有し、不要時は削除</p>
+
+    <h3>【7．開示等の請求】</h3>
+    <p>適切に対応</p>
+
+    <h3>【8．法令遵守】</h3>
+    <p>関連法令を遵守</p>
+
+    <h3>【9．お問い合わせ】</h3>
+    <p>合同会社TAKE THREE<br>電話　090-2016-7284<br>Mail yamayoshi.take3@gmail.com</p>
+  </div>
+</div>
+
+<script>
+function openPrivacyModal() {
+  document.getElementById('privacy-modal').classList.add('open');
+}
+
+function closePrivacyModal() {
+  document.getElementById('privacy-modal').classList.remove('open');
+}
+
+// モーダル背景をクリックしても閉じる
+document.addEventListener('DOMContentLoaded', function() {
+  const modal = document.getElementById('privacy-modal');
+  if (modal) {
+    modal.addEventListener('click', function(e) {
+      if (e.target === modal) {
+        closePrivacyModal();
+      }
+    });
+  }
+});
+</script>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <h3>合同会社 TAKE THREE</h3>
+      <p>『鈑金見積の適正化・透明化』で自動車業界の未来を明るく。WINCAR正規代理店として、見積分析と業務システム導入を通じてお客様の利益向上に貢献します。</p>
+    </div>
+    <div class="footer-col">
+      <h4>Sitemap</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Service Area</h4>
+      <ul>
+        <li>全国対応</li>
+        <li>オンライン相談可</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 TAKE THREE LLC. All rights reserved.</span>
+    <div><a href="javascript:void(0);" onclick="openPrivacyModal()" style="color:inherit;text-decoration:underline;cursor:pointer;">個人情報保護方針</a></div>
+  </div>
+</footer>
+
+<script>
+  // モバイルメニュー
+  const toggle = document.querySelector('.menu-toggle');
+  const links = document.querySelector('.nav-links');
+  toggle.addEventListener('click', () => {
+    links.classList.toggle('open');
+  });
+</script>
+
+</body>
+</html>
